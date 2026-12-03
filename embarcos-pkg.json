@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "url": "https://github.com/bareboat-necessities/dist2land",
+  "release_tag": "debian-release-v0.9.9",
+  "name": "dist2land",
+  "description": "A command-line utility that computes the distance from a GPS position to the nearest land."
+}

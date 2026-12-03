@@ -63,7 +63,19 @@ $ ./dist2land distance --lat 36.84 --lon -62.42 --json 2>/dev/null
 {"query":{"lat_deg":36.84000000,"lon_deg":-62.42000000},"result":{"distance":404187.590,"units":"m","metric":"geodesic","provider":"osm","land_lat_deg":44.65687940,"land_lon_deg":-62.86739060,"distance_m":404187.590,"geodesic_m":404187.590,"in_land":false,"shp":"C:\\Users\\17326\\AppData\\Local\\dist2land\\providers\\osm\\extracted\\land-polygons-split-4326\\land_polygons.shp"}}
 ```
 
-## Debian packages install via apt
+## Debian Bookworm and Trixie packages
+
+Follow the [EmbarcOS signed APT setup](https://github.com/EmbarcOS/embarcos-repo-deb/blob/main/docs/debian-apt-setup.md).
+Then install the program with `sudo apt-get install dist2land`. Install
+`dist2land-src` to get the Debian source files in `/usr/src/dist2land/`.
+Both suites support amd64, arm64, and armhf.
+
+To publish new Debian packages, update `debian/changelog` and the `release_tag`
+in `embarcos-pkg.json` together. Tag that commit as `debian-release-v<VERSION>`.
+The Debian packages workflow builds and install-tests every target in Debian,
+then publishes them with their source files, manifest and checksums.
+
+## Legacy APT feed
 
 Add the repo.
 
